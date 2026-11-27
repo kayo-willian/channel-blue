@@ -1,663 +1,597 @@
 ![Banner](assets/banner.png)
+
 # 🌊 Clean It Up! : Channel Blue
 
-![GDevelop](https://img.shields.io/badge/Engine-GDevelop%205-blue)
-![Plataforma](https://img.shields.io/badge/Plataforma-PC%20%7C%20Mobile-green)
-![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
-[![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+<div align="center">
 
-🕹️ **[Jogar agora no navegador](https://gd.games/kayozkx/clean-it-up)**
+[![Leia em português](https://img.shields.io/badge/LEIA%20EM%20PORTUGU%C3%8AS-009C3B?style=for-the-badge)](pt-BR/README.md)
+[![Technical documentation](https://img.shields.io/badge/TECHNICAL%20DOCS-1E293B?style=for-the-badge)](docs/README.md)
 
-Jogo educacional 2D top-down desenvolvido no GDevelop 5
+![GDevelop](https://img.shields.io/badge/Engine-GDevelop%205-4F46E5?style=flat-square)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square)
+![Completed](https://img.shields.io/badge/Status-Completed-16A34A?style=flat-square)
+[![MIT](https://img.shields.io/badge/License-MIT-2563EB?style=flat-square)](LICENSE)
+
+**A 2D top-down educational game built with GDevelop 5.**
+
+[![Play in your browser](https://img.shields.io/badge/PLAY%20NOW-GD.games-0B3D91?style=for-the-badge)](https://gd.games/kayozkx/clean-it-up)
+
+</div>
 
 ## 📥 Download
 
-[![Download](https://img.shields.io/badge/Download-Windows-blue)](https://github.com/kayo-willian/Channel-Blue/releases/latest)
+[![Download](https://img.shields.io/badge/Download-Windows-0078D4?style=for-the-badge)](https://github.com/kayo-willian/channel-blue/releases/latest)
 
----
+## 📋 Table of Contents
 
-## 📋 Índice
+- [About the Game](#about-the-game)
+- [How to Play](#how-to-play)
+- [Repository Structure](#repository-structure)
+- [Controls](#controls)
+- [Characters and Objects](#characters-and-objects)
+- [Stage Comparison](#stage-comparison)
+- [Extensions Used](#extensions-used)
+- [Part 1 — The Beginning of the Mission](#part-1)
+  - [Scene 1 — Intro](#scene-1)
+  - [Scene 2 — Main Menu](#scene-2)
+  - [Scene 3 — Stage 1 Transition](#scene-3)
+  - [Scene 4 — Stage 1: Lake](#scene-4)
+  - [Scene 5 — Game Over 1](#scene-5)
+- [Part 2 — The Current](#part-2)
+  - [Scene 6 — Stage 2 Transition](#scene-6)
+  - [Scene 7 — Stage 2: River](#scene-7)
+  - [Scene 8 — Game Over 2](#scene-8)
+- [Part 3 — The Abyss](#part-3)
+  - [Scene 9 — Stage 3 Transition](#scene-9)
+  - [Scene 10 — Stage 3: Sea](#scene-10)
+  - [Scene 11 — Game Over 3](#scene-11)
+  - [Scene 12 — Victory](#scene-12)
+- [Credits](#credits)
+- [What I Learned](#what-i-learned)
+- [Challenges Faced](#challenges-faced)
+- [Project Results](#project-results)
+- [Inspirations](#inspirations)
+- [Author](#author)
 
-- [Sobre o Jogo](#-sobre-o-jogo)
-- [Como Jogar](#-como-jogar)
-- [Estrutura do Repositório](#-estrutura-do-repositório)
-- [Controles](#️-controles)
-- [Personagens e Objetos](#-personagens-e-objetos)
-- [Comparativo das 3 Fases](#-comparativo-das-3-fases)
-- [Extensões Utilizadas](#-extensões-utilizadas)
-- [Parte 1 — O Início da Missão](#-parte-1--o-início-da-missão)
-  - [Cena 1 — Intro](#-cena-1--intro)
-  - [Cena 2 — Menu Principal](#-cena-2--menu-principal)
-  - [Cena 3 — Transição Fase 1](#-cena-3--transição-fase-1)
-  - [Cena 4 — Fase 1: Lago](#️-cena-4--fase-1-lago--águas-esquecidas)
-  - [Cena 5 — Fim de Jogo 1](#-cena-5--fim-de-jogo-1)
-- [Parte 2 — A Correnteza](#-parte-2--a-correnteza)
-  - [Cena 6 — Transição Fase 2](#-cena-6--transição-fase-2)
-  - [Cena 7 — Fase 2: Rio](#-cena-7--fase-2-rio--correnteza-suja)
-  - [Cena 8 — Fim de Jogo 2](#-cena-8--fim-de-jogo-2)
-- [Parte 3 — O Abismo](#-parte-3--o-abismo)
-  - [Cena 9 — Transição Fase 3](#-cena-9--transição-fase-3)
-  - [Cena 10 — Fase 3: Mar](#-cena-10--fase-3-mar--abismo-de-plástico)
-  - [Cena 11 — Fim de Jogo 3](#-cena-11--fim-de-jogo-3)
-  - [Cena 12 — Vitória](#-cena-12--vitória)
-- [Créditos](#-créditos)
-- [O que Aprendi](#-o-que-aprendi)
-- [Desafios Enfrentados](#️-desafios-enfrentados)
-- [Resultados do Projeto](#-resultados-do-projeto)
-- [Inspirações](#-inspirações)
-- [Autor](#-autor)
+<a name="about-the-game"></a>
+## 🎮 About the Game
 
----
+Channel Blue is a water spirit who travels through three aquatic ecosystems, collecting trash and facing predators corrupted by pollution. The goal is to restore the environmental balance of each ecosystem, stage by stage.
 
-## 🎮 Sobre o Jogo
-
-Channel Blue é um espírito das águas que percorre três ecossistemas aquáticos coletando lixo e enfrentando predadores corrompidos pela poluição. O objetivo é restaurar o equilíbrio ambiental dos ecossistemas, fase por fase.
-
-**Gênero:** Ação / Educacional / Top-Down
-**Plataforma:** PC (Windows) e Mobile (Android)
+**Genre:** Action / Educational / Top-Down
+**Platform:** PC (Windows) and Mobile (Android)
 **Engine:** GDevelop 5
-**Tempo de gameplay:** ~15 minutos (3 fases de 5 min)
+**Playtime:** ~15 minutes (3 stages, ~5 min each)
 
----
+<a name="how-to-play"></a>
+## 🎯 How to Play
 
-## 🎯 Como Jogar
+1. Move Channel Blue through the scenario using the arrow keys or the virtual joystick.
+2. Collect the trash that flows through the ecosystem.
+3. Avoid obstacles and predators — each collision costs a life.
+4. Reach the collection goal before time runs out.
+5. Restore all three ecosystems to win.
 
-1. Mova Channel Blue pelo cenário usando as teclas direcionais ou joystick virtual.
-2. Colete o lixo que desce pelo ecossistema.
-3. Evite obstáculos e predadores — cada colisão custa uma vida.
-4. Complete a meta de coleta antes do tempo acabar.
-5. Restaure os três ecossistemas para vencer.
+<a name="repository-structure"></a>
+## 📂 Repository Structure
 
----
-
-## 📂 Estrutura do Repositório
-
-```
-
+```text
 channel-blue/
-│
 ├── assets/
-│   ├── cenas/
-│   │
-│   ├── eventos/
-│   │   ├── fase1/
-│   │   ├── fase2/
-│   │   ├── fase3/
-│   │   ├── fimdejogo1/
-│   │   ├── fimdejogo2/
-│   │   ├── fimdejogo3/
+│   ├── banner.png
+│   ├── scenes/
+│   ├── events/
 │   │   ├── intro/
 │   │   ├── menu/
-│   │   ├── transicao1/
-│   │   ├── transicao2/
-│   │   ├── transicao3/
-│   │   └── vitoria/
-│   │
+│   │   ├── transition-1/
+│   │   ├── stage-1/
+│   │   ├── game-over-1/
+│   │   ├── transition-2/
+│   │   ├── stage-2/
+│   │   ├── game-over-2/
+│   │   ├── transition-3/
+│   │   ├── stage-3/
+│   │   ├── game-over-3/
+│   │   └── victory/
 │   ├── gameplay/
-│   │
-│   └── objetos/
-│
+│   └── objects/
+├── docs/
+│   ├── README.md
+│   ├── game-mechanics.md
+│   ├── scene-flow.md
+│   └── technical-reference.md
+├── pt-BR/
+│   ├── README.md
+│   └── docs/
+│       ├── README.md
+│       ├── mecanicas-do-jogo.md
+│       ├── fluxo-de-cenas.md
+│       └── referencia-tecnica.md
 ├── LICENSE
 └── README.md
-
 ```
----
 
-## 🕹️ Controles
+Visual assets are shared by both versions; media filenames use English. The original GDevelop captures retain their Portuguese interface.
+
+<a name="controls"></a>
+## 🕹️ Controls
 
 ### PC
-| Tecla | Ação |
-|-------|------|
-| ↑ / W | Mover para cima |
-| ← / A | Mover para esquerda |
-| ↓ / S | Mover para baixo |
-| → / D | Mover para direita |
+| Key | Action |
+|-----|--------|
+| ↑ / W | Move up |
+| ← / A | Move left |
+| ↓ / S | Move down |
+| → / D | Move right |
 
 ### Mobile
-O jogo conta com suporte a joystick virtual na tela, permitindo jogar diretamente pelo celular via navegador no [GD.games](https://gd.games/kayozkx/clean-it-up).
+The game supports an on-screen virtual joystick, letting you play directly from your phone's browser on [GD.games](https://gd.games/kayozkx/clean-it-up).
 
-![Joystick](assets/objetos/joystick.png)
+![Joystick](assets/objects/joystick.png)
 
+<a name="characters-and-objects"></a>
+## 🎭 Characters and Objects
 
----
+### 💧 Channel Blue — Protagonist
 
-## 🎭 Personagens e Objetos
+The guardian spirit of the waters. Controlled by the player, it travels through the three ecosystems collecting trash while dodging obstacles and predators. Has 5 directional animations: idle, up, down, right, and left.
 
-### 💧 Channel Blue — Protagonista
+![Channel Blue](assets/objects/channel-blue.png)
 
-O espírito guardião das águas. Controlado pelo jogador, percorre os três ecossistemas coletando lixo e desviando de obstáculos e predadores. Possui 5 animações direcionais: parado, cima, baixo, direita e esquerda.
+![Channel Blue](assets/objects/up.png)
+![Channel Blue](assets/objects/down.png)
+![Channel Blue](assets/objects/left.png)
+![Channel Blue](assets/objects/right.png)
 
-![Channel Blue](assets/objetos/channelblue.png)
+### 🗑️ Trash
 
-![Channel Blue](assets/objetos/cima.png)
-![Channel Blue](assets/objetos/baixo.png)
-![Channel Blue](assets/objetos/esquerda.png)
-![Channel Blue](assets/objetos/direita.png)
+Collectible items that flow through the scenario. Each stage features different types of waste representing real pollution found in these ecosystems.
 
----
+| Stage | Trash Types |
+|-------|-------------|
+| Stage 1 — Lake | Plastic bottles, cans, plastic bags, packaging, glass bottles |
+| Stage 2 — River | Styrofoam, diapers, PVC pipes, plastic bags, tires, glass bottles |
+| Stage 3 — Sea | Barrels, packaging, straws, large plastic bottles, glass bottles |
 
-### 🗑️ Lixos
+![Trash](assets/objects/trash.png)
 
-Itens coletáveis que descem pelo cenário. Cada fase possui tipos diferentes de resíduos representando os reais encontrados nos ecossistemas.
+### 🚧 Obstacles
 
-| Fase | Tipos de Lixo |
-|------|--------------|
-| Fase 1 — Lago | Garrafas PET, latas, sacolas plásticas, embalagens e garrafas de vidro |
-| Fase 2 — Rio | Isopor, fraldas, canos PVC, sacolas, pneu e garrafas de vidro |
-| Fase 3 — Mar | Tambores, embalagens, canudos, garrafas PET grande, garrafas de vidro |
+Elements that damage the player on collision. In Stages 2 and 3, nearby obstacles (under 400px) actively chase the player.
 
-![Lixos](assets/objetos/lixos.png)
+| Stage | Obstacle Types |
+|-------|-----------------|
+| Stage 1 — Lake | Rocks, floating logs, snakes, piranhas |
+| Stage 2 — River | River rocks, long logs, whirlpools, alligators |
+| Stage 3 — Sea | Naval mines, stingrays, jellyfish |
 
----
+![Obstacles](assets/objects/obstacles.png)
 
-### 🚧 Obstáculos
+### 🐊 Alligator — Stage 1 Predator
 
-Elementos que causam dano ao jogador ao colidir. Nas Fases 2 e 3, obstáculos próximos (menos de 400px) passam a perseguir ativamente o jogador.
+The lake's predator. Actively chases the player at 120px/s. Has a 3-second immunity window between hits. Sprite flips depending on the player's direction.
+Larger size: 75x50px
 
-| Fase | Tipos de Obstáculo |
-|------|-------------------|
-| Fase 1 — Lago | Pedras, troncos flutuantes, cobras e piranhas |
-| Fase 2 — Rio | Pedras de rio, troncos longos, redemoinhos, jacarés |
-| Fase 3 — Mar | Minas navais, arraia, água-viva |
+![Alligator](assets/objects/alligator.png)
 
-![Obstáculos](assets/objetos/obstaculos.png)
+### 🐍 Water Snake — Stage 2 Predator
 
----
+The river's predator. Faster than the Alligator, chasing at 140px/s. Same immunity and sprite-flipping system. Represents the ecological imbalance caused by pollution. Larger size: 80x55px
 
-### 🐊 Jacaré — Predador Fase 1
+![Snake](assets/objects/water-snake.png)
 
-Predador do lago. Persegue ativamente o jogador com velocidade de 120px/s. Sistema de imunidade de 3 segundos entre danos. Sprite espelha conforme a direção do jogador.
-Tamanho maior: 75x50px
+### 🦈 Shark — Stage 3 Predator
 
-![Jacaré](assets/objetos/jacare.png)
+The most dangerous predator in the game. Chases at 160px/s. Same immunity and sprite-flipping system. Larger size: 150x100px.
 
----
-
-### 🐍 Cobra d'água — Predador Fase 2
-
-Predador do rio. Mais veloz que o Jacaré, persegue com 140px/s. Mesmo sistema de imunidade e espelhamento. Representa o desequilíbrio ecológico causado pela poluição.Tamanho maior: 80x55px
-
-![Cobra](assets/objetos/cobra.png)
-
----
-
-### 🦈 Tubarão — Predador Fase 3
-
-O predador mais perigoso do jogo. Persegue com 160px/s. Mesmo sistema de imunidade e espelhamento. Tamanho maior: 150x100px.
-
-![Tubarão](assets/objetos/tubarao.png)
-
----
+![Shark](assets/objects/shark.png)
 
 ### 📊 Interface — HUD
 
-Textos exibidos durante o gameplay em todas as fases:
+Text displayed during gameplay across all stages:
 
-| Elemento | Posição | Função |
-|----------|---------|--------|
-| Cronômetro | Canto superior esquerdo | Tempo restante em segundos |
-| Vidas | Canto superior esquerdo | Vidas restantes |
-| Meta | Canto superior esquerdo | Lixo coletado / Total necessário |
+| Element | Position | Function |
+|---------|----------|----------|
+| Timer | Top-left corner | Remaining time in seconds |
+| Lives | Top-left corner | Remaining lives |
+| Goal | Top-left corner | Trash collected / Total required |
 
-![HUD](assets/objetos/hudfase1.png)  ![HUD](assets/objetos/hudfase2.png)  ![HUD](assets/objetos/hudfase3.png)
+![HUD](assets/objects/hud-stage-1.png)  ![HUD](assets/objects/hud-stage-2.png)  ![HUD](assets/objects/hud-stage-3.png)
 
+<a name="stage-comparison"></a>
+## 📊 Stage Comparison
 
+| Parameter | Stage 1 — Lake | Stage 2 — River | Stage 3 — Sea |
+|-----------|-----------------|-------------------|------------------|
+| Trash Goal | 15 items | 25 items | 35 items |
+| Lives | 3 | 4 | 5 |
+| Initial trash speed | 80 px/s | 100 px/s | 100 px/s |
+| Initial obstacle speed | 60 px/s | 100 px/s | 100 px/s |
+| Obstacle chase force | — | 110 px/s | 120 px/s |
+| Trash Spawn Rate | every 2s | every 1s | every 0.8s |
+| Obstacle Spawn Rate | every 3s | every 2s | every 2s |
+| Current | ❌ | ✅ 125px/s | ✅ 140px/s |
+| Chasing Obstacles | ❌ | ✅ | ✅ |
+| Predator | Alligator | Water Snake | Shark |
+| Predator Speed | 120 px/s | 140 px/s | 160 px/s |
+| Predator Persists | ✅ | ✅ | ✅ |
 
+<a name="extensions-used"></a>
+## 🧩 Extensions Used
 
----
+| Extension | Function |
+|-----------|----------|
+| TopDownMovementAnimator | Character directional animations |
+| TopDownCornerSliding | Smooth corner sliding |
+| BehaviorRemapper | Control remapping |
+| SpriteMultitouchJoystick | Virtual joystick for mobile play |
+| Gamepads | External controller support |
 
-## 📊 Comparativo das 3 Fases
+Further reference: [game mechanics](docs/game-mechanics.md) · [scene flow](docs/scene-flow.md) · [technical reference](docs/technical-reference.md).
 
-| Parâmetro | Fase 1 — Lago | Fase 2 — Rio | Fase 3 — Mar |
-|-----------|--------------|-------------|-------------|
-| Meta de Lixo | 15 itens | 25 itens | 35 itens |
-| Vidas | 3 | 4 | 5 |
-| Velocidade do Lixo | 80 px/s | 100 px/s | 120 px/s |
-| Velocidade Obstáculo | 60 px/s | 110 px/s | 120 px/s |
-| Spawn Lixo | 2 segundos | 1 segundo | 0.8 segundos |
-| Spawn Obstáculo | 3 segundos | 2 segundos | 2 segundos |
-| Correnteza | ❌ | ✅ 125px/s | ✅ 140px/s |
-| Obstáculo Perseguidor | ❌ | ✅ | ✅ |
-| Predador | Jacaré | Cobra d'água | Tubarão |
-| Velocidade Predador | 120 px/s | 140 px/s | 160 px/s |
-| Predador Persiste | ✅ | ✅ | ✅ |
+<a name="part-1"></a>
+## 📖 Part 1 — The Beginning of the Mission
 
----
+<a name="scene-1"></a>
+### 🎬 Scene 1 — Intro
 
-## 🧩 Extensões Utilizadas
+The game's first screen. Shows a sequence of 3 animated slides before automatically moving to the Main Menu.
 
-| Extensão | Função |
-|----------|--------|
-| TopDownMovementAnimator | Animações direcionais do personagem |
-| TopDownCornerSliding | Deslizamento suave em cantos |
-| BehaviorRemapper | Remapeamento de controles |
-| SpriteMultitouchJoystick | Joystick virtual para jogar no celular |
-| Gamepads | Suporte a controles externos |
+![Intro](assets/scenes/intro-slide-1.png)
 
----
+![Intro](assets/scenes/intro-slide-2.png)
 
-# 📖 Parte 1 — O Início da Missão
+![Intro](assets/scenes/intro-slide-3.png)
 
----
+#### Event Group: Transition from Splash to Intro to Menu
 
-## 🎬 Cena 1 — Intro
+Three timed slides are displayed in sequence.
 
-Primeira tela do jogo. Exibe uma sequência de 3 slides animados antes de ir automaticamente para o Menu Principal.
+![Intro Events](assets/events/intro/intro-events.png)
 
-![Intro](assets/cenas/intro_slide1.png)
+<a name="scene-2"></a>
+### 🏠 Scene 2 — Main Menu
 
-![Intro](assets/cenas/intro_slide2.png)
+Starting screen with ambient music and a Play button. A 1-second delay (`DelayMenu`) prevents an accidental click from the previous scene from skipping ahead immediately.
 
-![Intro](assets/cenas/intro_slide3.png)
+![Main Menu](assets/scenes/menu.png)
 
-### Grupo: Transição da Apresentação para a Introdução e para o Menu
+#### Event Group: Main Menu
 
-Três slides temporizados são exibidos em sequência.
+![Menu Events](assets/events/menu/menu-events.png)
 
-![Eventos Intro](assets/eventos/intro/intro_eventos.png)
+<a name="scene-3"></a>
+### 📜 Scene 3 — Stage 1 Transition
 
----
+Shows 5 narrative slides telling Channel Blue's story and introducing the controls before entering Stage 1. Each slide is timed via `Timecontrole1`.
 
-## 🏠 Cena 2 — Menu Principal
+![Stage 1 Transition](assets/scenes/transition-1-slide-1.png)
 
-Tela inicial com música ambiente e botão Jogar. Um delay de 1 segundo (`DelayMenu`) evita que o clique acidental da cena anterior avance o jogo imediatamente.
+![Stage 1 Transition](assets/scenes/transition-1-slide-2.png)
 
-![Menu Principal](assets/cenas/menu.png)
+![Stage 1 Transition](assets/scenes/transition-1-slide-3-alternate.png)
 
-### Grupo: Menu Principal
+![Stage 1 Transition](assets/scenes/transition-1-slide-4.png)
 
-![Eventos Menu](assets/eventos/menu/menu_eventos.png)
+![Stage 1 Transition](assets/scenes/transition-1-slide-5.png)
 
----
+#### Event Group: Stage 1 Transition
 
-## 📜 Cena 3 — Transição Fase 1
+![Stage 1 Transition Events](assets/events/transition-1/transition-1-events.png)
 
-Exibe 3 slides narrativos contando a história de Channel Blue e apresentando os controles antes de entrar na Fase 1. Cada slide é controlado por intervalos de tempo via `Timecontrole1`.
+<a name="scene-4"></a>
+### 🏞️ Scene 4 — Stage 1: Lake — Forgotten Waters
 
-![Transição Fase 1](assets/cenas/transicao1_slide1.png)
+The player begins their journey in a polluted, forgotten lake. Goal: collect 15 pieces of trash within 300 seconds, with 3 lives. Predator: Alligator (120px/s). No current.
 
-![Transição Fase 1](assets/cenas/transicao1_slide2.png)
+![Stage 1](assets/scenes/stage-1.png)
 
-![Transição Fase 1](assets/cenas/transicao1_slide3(1).png)
+#### 🎥 Gameplay
 
-![Transição Fase 1](assets/cenas/transicao1_slide4.png)
+![Stage 1 Gameplay](assets/gameplay/stage-1-lake.gif)
 
-### Grupo: Transição Fase 1
+#### 🔵 Initialization
 
-![Eventos Transição 1](assets/eventos/transicao1/transicao1_eventos.png)
+Sets all initial variables: score, lives, trash collected, goal, stage-finished flag, remaining time. Starts all timers and the music. Keeps the player within the screen boundaries.
 
----
+![Stage 1 — Initialization](assets/events/stage-1/stage-1-initialization.png)
 
-## 🏞️ Cena 4 — Fase 1: Lago — Águas Esquecidas
+#### 🟡 Timer
 
-O jogador inicia sua jornada em um lago poluído e esquecido. Meta: coletar 15 lixos em 300 segundos com 3 vidas. Predador: Jacaré (120px/s). Sem correnteza.
+Calculates and displays remaining time by subtracting elapsed time from 300 seconds, using `TimerElapsedTime`.
 
-![Fase 1](assets/cenas/fase1.png)
+![Stage 1 — Timer](assets/events/stage-1/stage-1-timer.png)
 
-### 🎥 Gameplay
+#### 🟢 Spawn
 
-![Gameplay Fase 1](assets/gameplay/fase1_lago.gif)
+Spawns trash every 2 seconds and obstacles every 3 seconds at random positions at the top of the screen, with a constant downward force.
 
-### 🔵 Inicialização
+![Stage 1 — Spawn](assets/events/stage-1/stage-1-spawn.png)
 
-Define todas as variáveis iniciais: pontos, vidas, lixo coletado, meta, fase encerrada, tempo restante. Inicia todos os timers e a música. Limita a posição do jogador dentro dos limites da tela.
+#### ⚫ Screen Cleanup
 
-![Fase 1 — Inicialização](assets/eventos/fase1/fase1_inicializacao.png)
+Removes trash (Y≥723) and obstacles (Y≥780) that go past the bottom screen boundary.
 
----
+![Stage 1 — Screen Cleanup](assets/events/stage-1/stage-1-cleanup.png)
 
-### 🟡 Cronômetro
+#### 🔴 Collisions
 
-Calcula e exibe o tempo restante subtraindo o tempo decorrido de 300 segundos usando `TimerElapsedTime`.
+Collision with trash: +1 toward the goal = +1 trash collected, plays a sound effect. Collision with obstacle: -1 life, -1 from `LixoColetado`, obstacle deleted. If lives reach 0: Game Over.
 
-![Fase 1 — Cronômetro](assets/eventos/fase1/fase1_cronometro.png)
+![Stage 1 — Collisions](assets/events/stage-1/stage-1-collisions.png)
 
----
+#### 🟠 Stage Transition
 
-### 🟢 Spawn
+Upon reaching the 15-trash goal: background changes to a clean lake, objects are removed, a transition timer starts, and after 3 seconds the game moves to the Stage 2 transition. If time runs out: Game Over.
 
-Cria lixo a cada 2 segundos e obstáculos a cada 3 segundos em posições aleatórias no topo da tela, com força descendente constante.
+![Stage 1 — Stage Transition](assets/events/stage-1/stage-1-transition.png)
 
-![Fase 1 — Spawn](assets/eventos/fase1/fase1_spawn.png)
+#### 🟣 Predator — Alligator
 
----
+Actively chases the player with 120px/s force. Has a 3-second immunity window between hits. Sprite flips according to the player's direction.
 
-### ⚫ Limpeza de Tela
+![Stage 1 — Alligator](assets/events/stage-1/stage-1-predator.png)
 
-Remove lixo (Y≥723) e obstáculos (Y≥780) que saem pelos limites inferiores.
+<a name="scene-5"></a>
+### 💀 Scene 5 — Game Over 1
 
-![Fase 1 — Limpeza de Tela](assets/eventos/fase1/fase1_limpeza.png)
+Shown when the player loses all lives or runs out of time in Stage 1. Has two buttons:
+- **Restart** → goes directly back to Stage 1
+- **Menu** → returns to the Main Menu
 
----
+![Game Over 1](assets/scenes/game-over-1.png)
 
-### 🔴 Colisões
+#### Event Group: Game Over 1
 
-Colisão com lixo: +1 na meta = +1 lixo coletado, efeito sonoro. Colisão com obstáculo: -1 vida, obstáculo deletado. Se vidas chegam a 0: Game Over.
+![Game Over 1 Events](assets/events/game-over-1/game-over-1-events.png)
 
-![Fase 1 — Colisões](assets/eventos/fase1/fase1_colisoes.png)
+<a name="part-2"></a>
+## 📖 Part 2 — The Current
 
----
+<a name="scene-6"></a>
+### 📜 Scene 6 — Stage 2 Transition
 
-### 🟠 Transição de Fase
+Shows the presentation screen for Stage 2, titled "River: Dirty Current," before the stage begins. 3-second timer.
 
-Ao atingir a meta de 15 lixos: fundo muda para lago limpo, objetos são removidos, timer de transição inicia e após 3 segundos vai para a Fase 2. Se o tempo esgota: Game Over.
+![Stage 2 Transition](assets/scenes/transition-2-slide-1.png)
 
-![Fase 1 — Transição de Fase](assets/eventos/fase1/fase1_transicao.png)
+![Stage 2 Transition](assets/scenes/transition-2-slide-2.png)
 
----
+![Stage 2 Transition](assets/scenes/transition-2-slide-3.png)
 
-### 🟣 Predador — Jacaré
+#### Event Group: Stage 2 Transition
 
-Persegue ativamente o jogador com força de 120px/s. Sistema de imunidade de 3 segundos entre danos. Sprite espelha conforme a direção do jogador.
+![Stage 2 Transition Events](assets/events/transition-2/transition-2-events.png)
 
-![Fase 1 — Jacaré](assets/eventos/fase1/fase1_predador.png)
+<a name="scene-7"></a>
+### 🌊 Scene 7 — Stage 2: River — Dirty Current
 
----
+Increased difficulty with faster trash and obstacles. New mechanic: a constant 125px/s current pushes the player to the right. Goal: 25 trash items. Predator: Water Snake (140px/s).
 
-## 💀 Cena 5 — Fim de Jogo 1
+![Stage 2](assets/scenes/stage-2.png)
 
-Exibida ao perder todas as vidas ou esgotar o tempo na Fase 1. Possui dois botões:
-- **Reiniciar** → volta direto para a Fase 1
-- **Menu** → volta para o Menu Principal
+#### 🎥 Gameplay
 
-![Fim de Jogo 1](assets/cenas/fimjogo1.png)
+![Stage 2 Gameplay](assets/gameplay/stage-2-river.gif)
 
-### Grupo: Fim de Jogo 1
+#### 🔵 Initialization 2
 
-![Eventos Fim de Jogo 1](assets/eventos/fimdejogo1/fimjogo1_eventos.png)
+Same structure as Stage 1 with different values: 4 lives, goal of 25, higher speeds. Adds the current timer and the Water Snake spawn.
 
----
+![Stage 2 — Initialization](assets/events/stage-2/stage-2-initialization.png)
 
----
+#### 🟡 Timer 2
 
-# 📖 Parte 2 — A Correnteza
+Same system as Stage 1 — displays remaining time in seconds.
 
----
+![Stage 2 — Timer](assets/events/stage-2/stage-2-timer.png)
 
-## 📜 Cena 6 — Transição Fase 2
+#### 🟢 Spawn 2
 
-Exibe a tela de apresentação da Fase 2 com o nome "Rio: Correnteza Suja" antes de iniciar a fase. Timer de 3 segundos.
+Trash spawns every 1 second at 100px/s. Obstacles every 2 seconds. The current applies a constant force of 125px/s at 0° (rightward) on the player.
 
-![Transição Fase 2](assets/cenas/transicao2_slide1.png)
+![Stage 2 — Spawn](assets/events/stage-2/stage-2-spawn.png)
 
-![Transição Fase 2](assets/cenas/transicao2_slide2.png)
+#### ⚫ Screen Cleanup 2
 
-![Transição Fase 2](assets/cenas/transicao2_slide3.png)
+Removes trash (Y≥723) and obstacles (Y≥780).
 
-### Grupo: Transição para a Fase 2
+![Stage 2 — Screen Cleanup](assets/events/stage-2/stage-2-cleanup.png)
 
-![Eventos Transição 2](assets/eventos/transicao2/transicao2_eventos.png)
+#### 🔴 Collisions 2
 
----
+Same logic as Stage 1. Goal display updated to "/25". Obstacles within 400px of the player start chasing them. Obstacle collisions also subtract 2 from `LixoColetado`, as recorded in the event.
 
-## 🌊 Cena 7 — Fase 2: Rio — Correnteza Suja
+![Stage 2 — Collisions](assets/events/stage-2/stage-2-collisions.png)
 
-Dificuldade aumentada com lixo e obstáculos mais rápidos. Novidade: correnteza constante de 120px/s empurra o jogador para a direita. Meta: 25 lixos. Predador: Cobra d'água (140px/s).
+#### 🟠 Stage Transition 2
 
-![Fase 2](assets/cenas/fase2.png)
+Upon reaching 25 trash items: background changes to a clean river, the snake and objects are deleted, and the game moves to the Stage 3 transition after 3 seconds.
 
-### 🎥 Gameplay
+![Stage 2 — Stage Transition](assets/events/stage-2/stage-2-transition.png)
 
-![Gameplay Fase 2](assets/gameplay/fase2_rio.gif)
+#### 🟣 Predator — Water Snake
 
-### 🔵 Inicialização 2
+Chases at 140px/s — faster than the Alligator. Same immunity and sprite-flipping system.
 
-Mesma estrutura da Fase 1 com valores diferentes: 4 vidas, meta 25, velocidades maiores. Adiciona timer de correnteza e spawn da cobra.
+![Stage 2 — Water Snake](assets/events/stage-2/stage-2-predator.png)
 
-![Fase 2 — Inicialização](assets/eventos/fase2/fase2_inicializacao.png)
+<a name="scene-8"></a>
+### 💀 Scene 8 — Game Over 2
 
----
+Shown when the player loses all lives or runs out of time in Stage 2. Has two buttons:
+- **Restart** → goes directly back to Stage 2
+- **Menu** → returns to the Main Menu
 
-### 🟡 Cronômetro 2
+![Game Over 2](assets/scenes/game-over-2.png)
 
-Mesmo sistema da Fase 1 — exibe tempo restante em segundos.
+#### Event Group: Game Over 2
 
-![Fase 2 — Cronômetro](assets/eventos/fase2/fase2_cronometro.png)
+![Game Over 2 Events](assets/events/game-over-2/game-over-2-events.png)
 
----
+<a name="part-3"></a>
+## 📖 Part 3 — The Abyss
 
-### 🟢 Spawn 2
+<a name="scene-9"></a>
+### 📜 Scene 9 — Stage 3 Transition
 
-Lixo criado a cada 1 segundo com velocidade de 100px/s. Obstáculos a cada 2 segundos. Correnteza aplica força constante de 125px/s no ângulo 0° (direita) sobre o jogador.
+Shows the presentation screen for Stage 3, titled "Sea: Plastic Abyss." 3-second timer.
 
-![Fase 2 — Spawn](assets/eventos/fase2/fase2_spawn.png)
+![Stage 3 Transition](assets/scenes/transition-3-slide-1.png)
 
----
+![Stage 3 Transition](assets/scenes/transition-3-slide-2.png)
 
-### ⚫ Limpeza de Tela 2
+![Stage 3 Transition](assets/scenes/transition-3-slide-3.png)
 
-Remove lixo (Y≥723) e obstáculos (Y≥780).
+#### Event Group: Final Transition
 
-![Fase 2 — Limpeza de Tela](assets/eventos/fase2/fase2_limpeza.png)
+![Stage 3 Transition Events](assets/events/transition-3/transition-3-events.png)
 
----
+<a name="scene-10"></a>
+### 🌐 Scene 10 — Stage 3: Sea — Plastic Abyss
 
-### 🔴 Colisões 2
+The hardest stage. Trash and obstacles with an initial force of 100px/s and obstacle chase force of 120px/s, a sea current, chasing obstacles, and a Shark that persists on screen. Goal: 35 trash items.
 
-Mesma lógica da Fase 1. Meta atualizada para "/25". Obstáculos a menos de 400px do jogador passam a persegui-lo.
+![Stage 3](assets/scenes/stage-3.png)
 
-![Fase 2 — Colisões](assets/eventos/fase2/fase2_colisoes.png)
+#### 🎥 Gameplay
 
----
+![Stage 3 Gameplay](assets/gameplay/stage-3-sea.gif)
 
-### 🟠 Transição de Fase 2
+#### 🔵 Initialization 3
 
-Ao atingir 25 lixos: fundo muda para rio limpo, cobra e objetos deletados, vai para Transição Fase 3 após 3 segundos.
+Goal of 35 trash items, epic music. Adds the Shark timer. Identical structure to previous stages, with maximum values.
 
-![Fase 2 — Transição de Fase](assets/eventos/fase2/fase2_transicao.png)
+![Stage 3 — Initialization](assets/events/stage-3/stage-3-initialization.png)
 
----
+#### 🟡 Timer 3
 
-### 🟣 Predador — Cobra d'água
+Same system as the previous stages.
 
-Persegue com 140px/s — mais rápida que o Jacaré. Mesmo sistema de imunidade e espelhamento de sprite.
+![Stage 3 — Timer](assets/events/stage-3/stage-3-timer.png)
 
-![Fase 2 — Cobra](assets/eventos/fase2/fase2_predador.png)
+#### 🟢 Spawn 3
 
----
+Trash every 0.8 seconds at 100px/s. Obstacles every 2 seconds at 100px/s. Current at 140px/s. All obstacles within 400px chase the player.
 
-## 💀 Cena 8 — Fim de Jogo 2
+![Stage 3 — Spawn](assets/events/stage-3/stage-3-spawn.png)
 
-Exibida ao perder todas as vidas ou esgotar o tempo na Fase 2. Possui dois botões:
-- **Reiniciar** → volta direto para a Fase 2
-- **Menu** → volta para o Menu Principal
+#### ⚫ Screen Cleanup 3
 
-![Fim de Jogo 2](assets/cenas/fimjogo2.png)
+Removes trash (Y≥723) and obstacles (Y≥780).
 
-### Grupo: Fim de Jogo 2
+![Stage 3 — Screen Cleanup](assets/events/stage-3/stage-3-cleanup.png)
 
-![Eventos Fim de Jogo 2](assets/eventos/fimdejogo2/fimjogo2_eventos.png)
+#### 🔴 Collisions 3
 
----
+Same logic. Goal display updated to "/35". Obstacle collisions also subtract 2 from `LixoColetado`, as recorded in the event.
 
-# 📖 Parte 3 — O Abismo
+![Stage 3 — Collisions](assets/events/stage-3/stage-3-collisions.png)
 
----
+#### 🟠 Stage Transition 3
 
-## 📜 Cena 9 — Transição Fase 3
+Upon reaching 35 trash items: background changes to a clean ocean, and after 3 seconds the game moves to the Victory screen.
 
-Exibe a tela de apresentação da Fase 3 com o nome "Mar: Abismo de Plástico". Timer de 3 segundos.
+![Stage 3 — Stage Transition](assets/events/stage-3/stage-3-transition.png)
 
-![Transição Fase 3](assets/cenas/transicao3_slide1.png)
+#### 🟣 Predator — Shark
 
-![Transição Fase 3](assets/cenas/transicao3_slide2.png)
+The most dangerous predator. 160px/s, persists on screen as a constant threat. Size 150x100px. Same immunity and sprite-flipping system.
 
-![Transição Fase 3](assets/cenas/transicao3_slide3.png)
+![Stage 3 — Shark](assets/events/stage-3/stage-3-predator.png)
 
-### Grupo: Transição Final
+<a name="scene-11"></a>
+### 💀 Scene 11 — Game Over 3
 
-![Eventos Transição 3](assets/eventos/transicao3/transicao3_eventos.png)
+Shown when the player loses all lives or runs out of time in Stage 3. Has two buttons:
+- **Restart** → goes directly back to Stage 3
+- **Menu** → returns to the Main Menu
 
----
+![Game Over 3](assets/scenes/game-over-3.png)
 
-## 🌐 Cena 10 — Fase 3: Mar — Abismo de Plástico
+#### Event Group: Game Over 3
 
-A fase mais difícil. Lixo e obstáculos na velocidade máxima (120px/s), correnteza marítima, obstáculos perseguidores e o Tubarão que persiste na tela. Meta: 35 lixos.
+![Game Over 3 Events](assets/events/game-over-3/game-over-3-events.png)
 
-![Fase 3](assets/cenas/fase3.png)
+<a name="scene-12"></a>
+### 🏆 Scene 12 — Victory
 
-### 🎥 Gameplay
+Final screen shown after completing all 3 stages. Two timed celebration slides with triumphant music. After 11 seconds, shows the final screen with the logo and a button to return to the Menu.
 
-![Gameplay Fase 3](assets/gameplay/fase3_mar.gif)
+![Victory](assets/scenes/victory-slide-1.png)
+![Victory](assets/scenes/victory-slide-2.png)
+![Victory](assets/scenes/victory-slide-3.png)
 
-### 🔵 Inicialização 3
+#### Event Group: Victory
 
-Meta de 35 lixos, música épica. Adiciona timer do tubarão. Estrutura idêntica às fases anteriores com valores máximos.
+![Victory Events](assets/events/victory/victory-events.png)
 
-![Fase 3 — Inicialização](assets/eventos/fase3/fase3_inicializacao.png)
+<a name="credits"></a>
+## 🎨 Credits
 
----
+| Resource | Tool | Use |
+|----------|------|-----|
+| Sprites and backgrounds | ChatGPT (DALL-E) | Characters, objects, and backgrounds |
+| Interfaces | Canva Magic Media | HUD and menus |
+| Music | Suno.ai | Soundtrack |
+| Sound effects | Freesound.org | Gameplay sounds |
+| Engine and visual tools | GDevelop 5 | Development, events, logic, and game publishing |
 
-### 🟡 Cronômetro 3
+<a name="what-i-learned"></a>
+## 📚 What I Learned
 
-Mesmo sistema das fases anteriores.
+- Structuring games into scenes and events in GDevelop
+- Building stage systems with progressive difficulty
+- Developing 2D top-down games
+- Designing interfaces and HUDs for games
+- Publishing games for PC and Mobile
 
-![Fase 3 — Cronômetro](assets/eventos/fase3/fase3_cronometro.png)
+<a name="challenges-faced"></a>
+## ⚔️ Challenges Faced
 
----
+- Implementing the predator-chasing system without freezing the game
+- Balancing progressive difficulty across the three stages
+- Adapting controls to work well on both PC and mobile
+- Optimizing object spawning to avoid performance overload
 
-### 🟢 Spawn 3
+<a name="project-results"></a>
+## 📊 Project Results
 
-Lixo a cada 0.8 segundos com 100px/s. Obstáculos a cada 2 segundos com 100px/s. Correnteza 140px/s. Todos os obstáculos a menos de 400px perseguem o jogador.
+| Metric | Result |
+|--------|--------|
+| Scenes developed | 12 |
+| Playable stages | 3 |
+| Playtime | ~15 minutes |
+| Platforms | PC and Mobile |
+| Published on | [GD.games](https://gd.games/kayozkx/clean-it-up) |
 
-![Fase 3 — Spawn](assets/eventos/fase3/fase3_spawn.png)
+**Implemented systems:**
+- ✅ Trash collection with per-stage goals
+- ✅ Lives system
+- ✅ Countdown timer
+- ✅ Predators with chasing AI
+- ✅ Current (Stages 2 and 3)
+- ✅ Virtual joystick for Mobile
+- ✅ Intro, transition, and victory screens
 
----
+<a name="inspirations"></a>
+## 💡 Inspirations
 
-### ⚫ Limpeza de Tela 3
+- The name "Channel Blue" was inspired by Frank Ocean's album "Channel Orange"
+- The connection between the artist's name "Ocean" and the game's aquatic ecosystems made the reference feel even more natural
+- I had always wanted to make a game, and this project was my first chance to make that happen
+- Concern about pollution in aquatic ecosystems around the world
+- A desire to create something accessible and fun
+- A wish to combine entertainment with environmental awareness in a single experience
+- Curiosity about building a game from scratch using modern tools
 
-Remove lixo (Y≥723) e obstáculos (Y≥780).
+<a name="author"></a>
+## 👤 Author
 
-![Fase 3 — Limpeza de Tela](assets/eventos/fase3/fase3_limpeza.png)
+Developed by **Kayozkx**
 
----
+> A project focused on environmental education and the preservation of aquatic ecosystems.
 
-### 🔴 Colisões 3
-
-Mesma lógica. Meta atualizada para "/35".
-
-![Fase 3 — Colisões](assets/eventos/fase3/fase3_colisoes.png)
-
----
-
-### 🟠 Transição de Fase 3
-
-Ao atingir 35 lixos: fundo muda para oceano limpo e após 3 segundos vai para a tela de Vitória.
-
-![Fase 3 — Transição de Fase](assets/eventos/fase3/fase3_transicao.png)
-
----
-
-### 🟣 Predador — Tubarão
-
-O predador mais perigoso. 160px/s, persiste na tela como ameaça constante. Tamanho 150x100px. Mesmo sistema de imunidade e espelhamento.
-
-![Fase 3 — Tubarão](assets/eventos/fase3/fase3_predador.png)
-
----
-
-## 💀 Cena 11 — Fim de Jogo 3
-
-Exibida ao perder todas as vidas ou esgotar o tempo na Fase 3. Possui dois botões:
-- **Reiniciar** → volta direto para a Fase 3
-- **Menu** → volta para o Menu Principal
-
-![Fim de Jogo 3](assets/cenas/fimjogo3.png)
-
----
-
-### Grupo: Fim de Jogo 3
-
-![Eventos Fim de Jogo 3](assets/eventos/fimdejogo3/fimjogo3_eventos.png)
-
----
-
-## 🏆 Cena 12 — Vitória
-
-Tela final exibida ao completar as 3 fases. Dois slides comemorativos temporizados com música de triunfo. Após 11 segundos exibe a tela final com logo e botão para voltar ao Menu.
-
-![Vitória](assets/cenas/vitoria_slide1.png)
-![Vitória](assets/cenas/vitoria_slide2.png)
-![Vitória](assets/cenas/vitoria_slide3.png)
-
-
-### Grupo: Vitória
-
-![Eventos Vitória](assets/eventos/vitoria/vitoria_eventos.png)
-
----
-
-## 🎨 Créditos
-
-| Recurso | Ferramenta | Uso |
-|---------|-----------|-----|
-| Sprites e cenários | ChatGPT (DALL-E) | Personagens, objetos e fundos |
-| Interfaces | Canva Magic Media | HUD e menus |
-| Músicas | Suno.ai | Trilha sonora |
-| Efeitos sonoros | Freesound.org | Sons do gameplay |
-| Engine e ferramentas visuais | GDevelop 5 | Desenvolvimento, eventos, lógica e publicação do jogo |
-
----
-
-## 📚 O que Aprendi
-
-- Estruturação de jogos em cenas e eventos no GDevelop
-- Criação de sistemas de fases com dificuldade progressiva
-- Desenvolvimento de jogos 2D top-down
-- Design de interfaces e HUD para jogos
-- Publicação de jogos para PC e Mobile
-  
----
-
-## ⚔️ Desafios Enfrentados
-
-- Implementar o sistema de perseguição dos predadores sem travar o jogo
-- Equilibrar a dificuldade progressiva entre as três fases
-- Adaptar os controles para funcionar bem tanto no PC quanto no mobile
-- Otimizar o spawn de objetos para não sobrecarregar o desempenho
-
----
-
-## 📊 Resultados do Projeto
-
-| Métrica | Resultado |
-|---------|-----------|
-| Cenas desenvolvidas | 12 |
-| Fases jogáveis | 3 |
-| Tempo de gameplay | ~15 minutos |
-| Plataformas | PC e Mobile |
-| Publicado em | [GD.games](https://gd.games/kayozkx/clean-it-up) |
-
-**Sistemas implementados:**
-- ✅ Coleta de lixo com metas por fase
-- ✅ Sistema de vidas
-- ✅ Cronômetro regressivo
-- ✅ Predadores com IA de perseguição
-- ✅ Correnteza (Fases 2 e 3)
-- ✅ Joystick virtual para Mobile
-- ✅ Telas de intro, transição e vitória
-
----
-
-## 💡 Inspirações
-
-- O nome "Channel Blue" foi inspirado no álbum "Channel Orange" de Frank Ocean
-- A conexão entre o nome "Ocean" do artista e os ecossistemas aquáticos do jogo tornou a referência ainda mais natural
-- Sempre tive vontade de criar um jogo e esse projeto foi minha primeira oportunidade de tornar isso realidade
-- Preocupação com a poluição dos ecossistemas aquáticos ao redor do mundo
-- Vontade de criar um jogo acessível e divertido
-- Desejo de unir diversão e consciência ambiental em uma só experiência
-- Curiosidade em explorar o desenvolvimento de jogos do zero usando ferramentas modernas
-
----
-
-## 👤 Autor
-
-Desenvolvido por **Kayozkx**
-
----
-
-
-> Projeto com foco em educação ambiental e preservação dos ecossistemas aquáticos.
-
-> Início do Desenvolvimento — 26 maio de 2026.
+> Development started — May 26, 2026.
